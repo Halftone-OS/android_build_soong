@@ -78,8 +78,8 @@ dalvik\..*
 libcore\..*
 android\..*
 com\.android\..*
-# Found by Nothing Camera under this name
-com\.nothing
+# Found by Nothing Camera under these names
+com\.nothing(\.kafka)?
 ###################################################
 # android.test.base.jar
 junit\.extensions
